@@ -1200,7 +1200,7 @@
         </div>
 
         <div class="modal-actions">
-          <button type="submit" class="btn-primary" id="collabSubmitMailBtn">送出至試算表</button>
+          <button type="submit" class="btn-primary" id="collabSubmitMailBtn">送出合作洽詢</button>
           <button type="button" class="btn-secondary" id="collabOpenMailDraftBtn">開啟信件寄出</button>
           <button type="button" class="btn-secondary" id="collabCopyFormBtn">複製表單內容</button>
           <button type="button" class="btn-secondary" id="collabCancelBtn">取消</button>
@@ -1289,14 +1289,14 @@
             messagePlaceholder: "請簡述專案背景、系統需求、預期時程或職涯機會細節...",
             gasEndpointLabel: "Google Apps Script Web App 網址",
             gasEndpointPlaceholder: "https://script.google.com/macros/s/AKfycb.../exec",
-            submitMailBtn: "送出至試算表",
+            submitMailBtn: "送出合作洽詢",
             openMailDraftBtn: "開啟信件寄出",
             copyFormBtn: "複製表單內容",
             cancelBtn: "取消",
             errRequired: "請填寫您的稱呼、回覆信箱與合作內容說明。",
             errEmail: "請輸入有效的電子郵件格式。",
-            errGasMissing: "尚未設定 Google Apps Script Web App 網址（/exec），請填入網址或改用「開啟信件寄出」／「複製表單內容」。",
-            errGasInvalidUrl: "Google Apps Script 網址格式不正確，請確認是否為 https://script.google.com/macros/s/.../exec。",
+            errGasMissing: "尚未設定聯絡服務網址，請改用「開啟信件寄出」或「複製表單內容」。",
+            errGasInvalidUrl: "聯絡服務網址格式不正確，請改用「開啟信件寄出」或「複製表單內容」。",
             submittingSheet: "正在送出合作資訊，請稍候...",
             sheetSuccess: "已收到您的合作資訊，我會盡快與您聯繫！",
             sheetFail: "送出失敗，請稍後再試或改用 Email／LinkedIn 聯繫。",
@@ -1466,7 +1466,7 @@
           },
           collabModal: {
             title: "Collaboration & Inquiry",
-            subtitle: "Share your project goals or role details to submit to Google Sheets, open email, or copy.",
+            subtitle: "Share your project goals or role details to submit directly, open email, or copy.",
             closeAria: "Close modal",
             nameLabel: "Your Name *",
             namePlaceholder: "e.g. Alex Chen",
@@ -1485,14 +1485,14 @@
             messagePlaceholder: "Describe your project scope, system requirements, timeline, or role opportunity...",
             gasEndpointLabel: "Google Apps Script Web App URL",
             gasEndpointPlaceholder: "https://script.google.com/macros/s/AKfycb.../exec",
-            submitMailBtn: "Send to Sheet",
+            submitMailBtn: "Send Inquiry",
             openMailDraftBtn: "Open Email Draft",
             copyFormBtn: "Copy Form Text",
             cancelBtn: "Cancel",
             errRequired: "Please fill in your name, reply email, and inquiry details.",
             errEmail: "Please enter a valid email address.",
-            errGasMissing: "Google Apps Script Web App URL (/exec) is missing. Enter a URL or use Email / Copy.",
-            errGasInvalidUrl: "Invalid Google Apps Script URL. Please ensure it starts with https://script.google.com/macros/s/.",
+            errGasMissing: "Service endpoint is unavailable. Please use Open Email Draft or Copy Form Text.",
+            errGasInvalidUrl: "Invalid service endpoint URL. Please use Open Email Draft or Copy Form Text.",
             submittingSheet: "Submitting your inquiry, please wait...",
             sheetSuccess: "Your inquiry has been sent. I will get back to you soon!",
             sheetFail: "Submission failed. Please try again or reach out via email or LinkedIn.",
@@ -2060,7 +2060,6 @@
       function isValidEmailAddress(email) {
         var trimmed = String(email || "").trim();
         if (!trimmed || trimmed.length > 254) return false;
-        // 避免連續點號、開頭或結尾點號，並要求合法本機端與頂級網域
         var emailRegex = /^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)+$/;
         if (!emailRegex.test(trimmed)) return false;
 
@@ -2168,13 +2167,6 @@
         };
       }
 
-      /**
-       * 送出表單至 Google Apps Script Web App
-       * 說明：GAS Web App 跨網域（CORS）呼叫時，使用 `Content-Type: text/plain;charset=utf-8`
-       * 可避免瀏覽器送出額外的 OPTIONS preflight 請求導致 GAS 端回傳 405/CORS 阻擋；
-       * 若部署設定為「任何人皆可存取」，一般 fetch 可讀取回應；若遇到沙箱/CORS 限制，
-       * 則退回 `mode: "no-cors"` 送出請求（不透明回應但資料仍可抵達 GAS `doPost`）。
-       */
       function submitToGoogleSheet(payload) {
         var cm = I18N_DATA[state.lang].collabModal;
         if (state.submittingSheet) return;
@@ -2250,7 +2242,6 @@
             finishSubmit(true, cm.sheetSuccess);
           })
           .catch(function () {
-            // 針對部分瀏覽器或預覽環境對 GAS 重新導向的 CORS 限制，改以 no-cors 發送確保資料寫入
             fetch(payload.gasUrl, {
               method: "POST",
               mode: "no-cors",
@@ -2507,7 +2498,6 @@
                 }
                 return;
               }
-              // 只要信箱格式與網域皆已更正為合法，不論先前狀態為何皆立即清除錯誤提示
               var statusEl = document.getElementById("collabStatus");
               if (
                 state.modalErrorType === "email" ||
