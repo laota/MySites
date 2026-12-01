@@ -1,0 +1,2545 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>廖昱旻 Laota｜資深後端與 AI 工程化工程師</title>
+
+  <!-- SEO Meta Tags -->
+  <meta
+    name="description"
+    id="seoMetaDescription"
+    content="廖昱旻（Laota）擁有近 10 年後端開發經驗，職涯橫跨高即時性遊戲伺服器、TRON 區塊鏈底層基礎設施與企業級 AI 應用自動化，專精 Go、Python、Node.js、Clean Architecture、RAG 與 AI Harness。"
+  />
+  <meta
+    name="keywords"
+    id="seoMetaKeywords"
+    content="廖昱旻, Laota, 資深後端工程師, AI 應用工程師, AI Harness, Clean Architecture, TRON 節點, RAG, 向量資料庫, ComfyUI, Flux, Golang, Python"
+  />
+  <meta name="author" content="廖昱旻 Laota" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+
+  <!-- Open Graph & Twitter Card for SEO / GEO -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" id="ogMetaTitle" content="廖昱旻 Laota｜資深後端與 AI 工程化工程師" />
+  <meta
+    property="og:description"
+    id="ogMetaDescription"
+    content="近十年後端架構底蘊，驅動高可用系統與 AI 工程化落地。橫跨遊戲伺服器、區塊鏈基礎設施、RAG 知識庫與生成式 AI 自動化。"
+  />
+  <meta
+    property="og:image"
+    content="https://img.ai365.fans/cdn-cgi/image/width=1400,quality=90,format=auto/artworks/3a33f8db-aa59-457c-87e5-12a8f12a08aa/6ik2b04xvyk.png"
+  />
+  <meta property="og:url" content="https://www.linkedin.com/in/laota/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" id="twitterMetaTitle" content="廖昱旻 Laota｜資深後端與 AI 工程化工程師" />
+  <meta
+    name="twitter:description"
+    id="twitterMetaDescription"
+    content="資深後端工程師（自動化 × AI Harness）與 AI 應用工程師，專注高可用架構、Clean Architecture 與 AI 工程化實戰。"
+  />
+
+  <!-- GEO & AEO Structured Data (JSON-LD: Person + ProfilePage + FAQPage) -->
+  <script type="application/ld+json" id="jsonLdGraph">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://www.linkedin.com/in/laota/#person",
+          "name": "廖昱旻 Laota",
+          "alternateName": ["Laota", "廖昱旻"],
+          "jobTitle": "Senior Backend & AI Application Engineer",
+          "url": "https://www.linkedin.com/in/laota/",
+          "email": "mailto:laota8032@gmail.com",
+          "image": "https://img.ai365.fans/cdn-cgi/image/width=1400,quality=90,format=auto/artworks/3a33f8db-aa59-457c-87e5-12a8f12a08aa/6ik2b04xvyk.png",
+          "sameAs": ["https://www.linkedin.com/in/laota/"],
+          "knowsAbout": [
+            "Golang",
+            "Python",
+            "Node.js",
+            "Clean Architecture",
+            "RESTful API",
+            "TCP/IP",
+            "MySQL",
+            "Redis",
+            "Docker",
+            "AWS EC2",
+            "TRON Blockchain Node",
+            "AI Harness",
+            "AI Agent",
+            "RAG",
+            "Vector Database",
+            "ComfyUI Workflow",
+            "Flux Fine-Tuning",
+            "Vibe Coding"
+          ]
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://www.linkedin.com/in/laota/#profilepage",
+          "name": "廖昱旻 Laota｜資深後端與 AI 工程化工程師",
+          "mainEntity": {
+            "@id": "https://www.linkedin.com/in/laota/#person"
+          },
+          "inLanguage": "zh-Hant"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.linkedin.com/in/laota/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "廖昱旻（Laota）的核心技術背景與職涯經驗為何？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "擁有近 10 年後端開發經驗，職涯橫跨高即時性遊戲伺服器（Unity / Game Server）、TRON 區塊鏈底層基礎設施與企業級 AI 應用自動化，強調系統穩定度與 AI Harness 工程化落地。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "廖昱旻（Laota）目前尋找哪類職涯機會？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "積極探索資深後端工程師（結合自動化與 AI Harness 流程）或 AI 應用工程師職涯機會，歡迎透過 LinkedIn 或 laota8032@gmail.com 聯繫交流。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+
+  <style>
+    /* =====================================================================
+       1. 設計變數（支援深色 / 淺色主題切換，無外部依賴）
+       ===================================================================== */
+    :root,
+    [data-theme="dark"] {
+      --bg-body: #090d16;
+      --bg-surface: #111827;
+      --bg-surface-elevated: #172033;
+      --bg-subtle: rgba(148, 163, 184, 0.08);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-secondary: #818cf8;
+      --accent-glow: rgba(56, 189, 248, 0.22);
+      --border-subtle: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(56, 189, 248, 0.42);
+      --badge-bg: rgba(56, 189, 248, 0.12);
+      --badge-text: #7dd3fc;
+      --shadow-card: 0 12px 30px -12px rgba(0, 0, 0, 0.55);
+      --header-bg: rgba(9, 13, 22, 0.85);
+      --hero-gradient: radial-gradient(circle at 80% 15%, rgba(56, 189, 248, 0.16), transparent 45%),
+                       radial-gradient(circle at 15% 80%, rgba(129, 140, 248, 0.14), transparent 45%);
+      --success: #34d399;
+      --error-text: #f87171;
+    }
+
+    [data-theme="light"] {
+      --bg-body: #f8fafc;
+      --bg-surface: #ffffff;
+      --bg-surface-elevated: #f1f5f9;
+      --bg-subtle: rgba(15, 23, 42, 0.04);
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --accent: #0284c7;
+      --accent-secondary: #4f46e5;
+      --accent-glow: rgba(2, 132, 199, 0.16);
+      --border-subtle: rgba(15, 23, 42, 0.12);
+      --border-strong: rgba(2, 132, 199, 0.42);
+      --badge-bg: rgba(2, 132, 199, 0.1);
+      --badge-text: #0369a1;
+      --shadow-card: 0 12px 28px -12px rgba(15, 23, 42, 0.12);
+      --header-bg: rgba(248, 250, 252, 0.88);
+      --hero-gradient: radial-gradient(circle at 80% 15%, rgba(2, 132, 199, 0.12), transparent 45%),
+                       radial-gradient(circle at 15% 80%, rgba(79, 70, 229, 0.1), transparent 45%);
+      --success: #059669;
+      --error-text: #dc2626;
+    }
+
+    /* =====================================================================
+       2. 基礎重設與行動版優先排版
+       ===================================================================== */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      background-color: var(--bg-body);
+      background-image: var(--hero-gradient);
+      color: var(--text-primary);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding-left: 1.25rem;
+      padding-right: 1.25rem;
+    }
+
+    section {
+      padding-top: 3.75rem;
+      padding-bottom: 3.75rem;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+      }
+
+      section {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+      }
+    }
+
+    /* =====================================================================
+       3. 頂部導覽列與多工控制列
+       ===================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background-color: var(--header-bg);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 4rem;
+      gap: 0.75rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+    }
+
+    .brand-dot {
+      width: 0.65rem;
+      height: 0.65rem;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+      box-shadow: 0 0 12px var(--accent-glow);
+      flex-shrink: 0;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 1.25rem;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .desktop-nav a:hover {
+      color: var(--accent);
+    }
+
+    .utility-controls {
+      display: none;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    @media (min-width: 960px) {
+      .desktop-nav,
+      .utility-controls {
+        display: flex;
+      }
+    }
+
+    .ctrl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      min-height: 2.35rem;
+      padding: 0.4rem 0.75rem;
+      border-radius: 0.6rem;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 0.84rem;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .ctrl-btn:hover {
+      border-color: var(--border-strong);
+      background-color: var(--bg-surface-elevated);
+    }
+
+    .ctrl-btn.is-active {
+      border-color: var(--accent);
+      background-color: var(--badge-bg);
+      color: var(--badge-text);
+    }
+
+    .mobile-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    @media (min-width: 960px) {
+      .mobile-actions {
+        display: none;
+      }
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 0.6rem;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      font-size: 1.15rem;
+    }
+
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding: 0.75rem 1.25rem 1.25rem;
+      border-bottom: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface);
+    }
+
+    .mobile-drawer.open {
+      display: flex;
+    }
+
+    .mobile-drawer a {
+      padding: 0.55rem 0.25rem;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border-subtle);
+      font-size: 0.95rem;
+    }
+
+    .mobile-drawer-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding-top: 0.5rem;
+    }
+
+    /* =====================================================================
+       4. 英雄區（身份背景與個人形象照）
+       ===================================================================== */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (min-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1.35fr 0.85fr;
+        gap: 2.5rem;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 9999px;
+      background-color: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.84rem;
+      font-weight: 600;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .hero-name-row {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+
+    .hero-name {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .hero-en-name {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .hero-title {
+      margin: 0.6rem 0 0;
+      font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+      font-weight: 650;
+      color: var(--text-secondary);
+      line-height: 1.4;
+    }
+
+    .hero-bio {
+      margin-top: 1.1rem;
+      font-size: 1rem;
+      color: var(--text-secondary);
+      max-width: 68ch;
+    }
+
+    .hero-cta-group {
+      margin-top: 1.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 2.75rem;
+      padding: 0.65rem 1.25rem;
+      border-radius: 0.75rem;
+      background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.94rem;
+      border: none;
+      box-shadow: 0 8px 20px -6px var(--accent-glow);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 2.75rem;
+      padding: 0.65rem 1.15rem;
+      border-radius: 0.75rem;
+      background-color: var(--bg-surface);
+      color: var(--text-primary);
+      font-weight: 650;
+      font-size: 0.94rem;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--border-strong);
+      background-color: var(--bg-surface-elevated);
+    }
+
+    .portrait-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 1.25rem;
+      padding: 1rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .portrait-frame {
+      width: 100%;
+      aspect-ratio: 4 / 4.2;
+      border-radius: 0.9rem;
+      overflow: hidden;
+      background-color: var(--bg-surface-elevated);
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .portrait-caption {
+      margin-top: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* =====================================================================
+       5. 區塊標題與卡片共用樣式
+       ===================================================================== */
+    .section-header {
+      margin-bottom: 2rem;
+    }
+
+    .section-eyebrow {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .section-title {
+      margin: 0.35rem 0 0;
+      font-size: clamp(1.55rem, 3.2vw, 2.1rem);
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+
+    .section-subtitle {
+      margin: 0.55rem 0 0;
+      color: var(--text-secondary);
+      max-width: 66ch;
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .highlights-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+      }
+    }
+
+    .highlight-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 1rem;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .highlight-card:hover {
+      border-color: var(--border-strong);
+    }
+
+    .highlight-num {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--accent);
+    }
+
+    .highlight-title {
+      margin: 0.3rem 0 0;
+      font-size: 1.15rem;
+      font-weight: 750;
+      line-height: 1.4;
+    }
+
+    .highlight-desc {
+      margin: 0.65rem 0 0;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .tag-chip {
+      padding: 0.25rem 0.65rem;
+      border-radius: 9999px;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    /* =====================================================================
+       6. 專業技能篩選與矩陣
+       ===================================================================== */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .filter-btn {
+      min-height: 2.35rem;
+      padding: 0.45rem 0.95rem;
+      border-radius: 9999px;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+      font-weight: 650;
+    }
+
+    .filter-btn.active {
+      background-color: var(--accent);
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .skill-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 1rem;
+      padding: 1.4rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .skill-card-title {
+      margin: 0 0 0.9rem;
+      font-size: 1.08rem;
+      font-weight: 750;
+      color: var(--accent);
+    }
+
+    .skill-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .skill-pill {
+      padding: 0.35rem 0.7rem;
+      border-radius: 0.5rem;
+      background-color: var(--bg-surface-elevated);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* =====================================================================
+       7. 職涯交流合作區與 AEO 常見問答區
+       ===================================================================== */
+    .contact-panel {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 1.25rem;
+      padding: 1.6rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 768px) {
+      .contact-panel {
+        padding: 2.25rem;
+      }
+    }
+
+    .contact-actions {
+      margin-top: 1.4rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .toast-feedback {
+      margin-top: 0.85rem;
+      min-height: 1.4rem;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--success);
+    }
+
+    .toast-feedback.is-error {
+      color: var(--error-text);
+    }
+
+    .aeo-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .aeo-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+      }
+    }
+
+    .aeo-item {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 1rem;
+      padding: 1.4rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .aeo-question {
+      margin: 0;
+      font-size: 1rem;
+      font-weight: 750;
+      line-height: 1.45;
+    }
+
+    .aeo-answer {
+      margin: 0.6rem 0 0;
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+    }
+
+    /* =====================================================================
+       8. 頁尾
+       ===================================================================== */
+    .site-footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 1.75rem 0;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    @media (min-width: 640px) {
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    /* =====================================================================
+       9. 右上角合作表單 Modal 樣式
+       ===================================================================== */
+    .ctrl-btn-accent {
+      background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+      color: #ffffff;
+      border-color: transparent;
+    }
+
+    .ctrl-btn-accent:hover {
+      opacity: 0.94;
+      background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+      border-color: transparent;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background-color: rgba(2, 6, 23, 0.72);
+      backdrop-filter: blur(6px);
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 34rem;
+      max-height: 90vh;
+      overflow-y: auto;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 1.15rem;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    @media (min-width: 640px) {
+      .modal-card {
+        padding: 1.75rem;
+      }
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .modal-title {
+      margin: 0;
+      font-size: 1.25rem;
+      font-weight: 800;
+    }
+
+    .modal-subtitle {
+      margin: 0.25rem 0 0;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .modal-close {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.25rem;
+      height: 2.25rem;
+      border-radius: 0.6rem;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-subtle);
+      color: var(--text-primary);
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.95rem;
+    }
+
+    @media (min-width: 640px) {
+      .form-row-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.95rem;
+      }
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .form-label {
+      font-size: 0.86rem;
+      font-weight: 650;
+      color: var(--text-primary);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.65rem 0.8rem;
+      border-radius: 0.65rem;
+      border: 1px solid var(--border-subtle);
+      background-color: var(--bg-surface-elevated);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+
+    .form-control:focus {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+      border-color: var(--accent);
+    }
+
+    textarea.form-control {
+      min-height: 6.5rem;
+      resize: vertical;
+    }
+
+    .modal-actions {
+      margin-top: 1.15rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .modal-status {
+      margin-top: 0.75rem;
+      min-height: 1.35rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--success);
+    }
+
+    .modal-status.is-error {
+      color: var(--error-text);
+    }
+
+    /* 送出中所有表單按鈕呈現灰色與不可點選狀態 */
+    .modal-card .btn-primary:disabled,
+    .modal-card .btn-secondary:disabled,
+    .modal-card .modal-close:disabled {
+      opacity: 0.48;
+      filter: grayscale(0.85);
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      border-color: var(--border-subtle);
+      box-shadow: none;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    /* 類似 alert 的非阻斷式浮動提示橫幅（不提及試算表） */
+    .notice-banner {
+      position: fixed;
+      top: 4.75rem;
+      right: 1rem;
+      z-index: 200;
+      max-width: 24rem;
+      padding: 0.85rem 1.1rem;
+      border-radius: 0.75rem;
+      background-color: var(--bg-surface-elevated);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      box-shadow: var(--shadow-card);
+      font-size: 0.92rem;
+      font-weight: 650;
+      display: none;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .notice-banner.open {
+      display: flex;
+    }
+
+    .notice-banner.is-error {
+      border-color: var(--error-text);
+      color: var(--error-text);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="brandName">廖昱旻 · Laota</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="主要導覽">
+        <a href="#about" id="navAbout">身份背景</a>
+        <a href="#highlights" id="navHighlights">實戰亮點</a>
+        <a href="#skills" id="navSkills">專業技能</a>
+        <a href="#contact" id="navContact">職涯交流</a>
+        <a href="#aeo-faq" id="navFaq">常見問答</a>
+      </nav>
+
+      <div class="utility-controls">
+        <button type="button" class="ctrl-btn" id="musicToggleBtn" aria-pressed="false">
+          <span id="musicIcon">♪</span>
+          <span id="musicLabel">背景音樂：關</span>
+        </button>
+        <button type="button" class="ctrl-btn" id="themeToggleBtn" aria-pressed="true">
+          <span id="themeIcon">☾</span>
+          <span id="themeLabel">深色模式</span>
+        </button>
+        <button type="button" class="ctrl-btn" id="langToggleBtn" aria-pressed="false">
+          <span id="langLabel">EN</span>
+        </button>
+        <button type="button" class="ctrl-btn ctrl-btn-accent" id="collabOpenBtn" aria-haspopup="dialog" aria-controls="collabModal">
+          <span id="collabBtnLabel">聯絡合作</span>
+        </button>
+      </div>
+
+      <div class="mobile-actions">
+        <button type="button" class="ctrl-btn ctrl-btn-accent" id="mobileCollabBtn" aria-haspopup="dialog" aria-controls="collabModal">
+          <span id="mobileCollabLabel">合作</span>
+        </button>
+        <button type="button" class="ctrl-btn" id="mobileMusicBtn" aria-pressed="false">♪</button>
+        <button type="button" class="ctrl-btn" id="mobileThemeBtn" aria-pressed="true">☾</button>
+        <button type="button" class="ctrl-btn" id="mobileLangBtn">EN</button>
+        <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-expanded="false" aria-label="開啟選單">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about" class="mobile-nav-link" id="mNavAbout">身份背景</a>
+      <a href="#highlights" class="mobile-nav-link" id="mNavHighlights">實戰亮點</a>
+      <a href="#skills" class="mobile-nav-link" id="mNavSkills">專業技能</a>
+      <a href="#contact" class="mobile-nav-link" id="mNavContact">職涯交流</a>
+      <a href="#aeo-faq" class="mobile-nav-link" id="mNavFaq">常見問答</a>
+      <div class="mobile-drawer-controls">
+        <span id="mobileAudioStatus" style="font-size: 0.84rem; color: var(--text-muted);"></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 區塊一：身份背景與形象照 -->
+    <section id="about" aria-labelledby="heroName">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-badge" id="heroBadge">近 10 年後端架構 × AI 工程化</span>
+          <div class="hero-name-row">
+            <h1 class="hero-name" id="heroName">廖昱旻</h1>
+            <span class="hero-en-name">Laota</span>
+          </div>
+          <p class="hero-title" id="heroTitle">資深後端工程師（自動化 × AI Harness）｜AI 應用工程師</p>
+          <p class="hero-bio" id="heroBio">
+            擁有近 10 年資訊產業後端開發經驗的資深軟體工程師，職涯橫跨高即時性遊戲伺服器（Unity / Game Server）、區塊鏈底層基礎設施，至現今的企業級 AI 應用與自動化系統。我深信優秀的技術應兼具「極致的系統穩定度」與「敏捷的商業落地能力」，致力於將 AI 工程化（AI Harness）融入開發與營運流程，大幅提升團隊交付效率與系統自動化程度。
+          </p>
+          <div class="hero-cta-group">
+            <a href="https://www.linkedin.com/in/laota/" target="_blank" rel="noopener noreferrer" class="btn-primary" id="heroLinkedinBtn">
+              LinkedIn 交流
+            </a>
+            <a href="mailto:laota8032@gmail.com" class="btn-secondary" id="heroEmailLink">
+              laota8032@gmail.com
+            </a>
+            <a href="#highlights" class="btn-secondary" id="heroHighlightsBtn">
+              查看實戰亮點
+            </a>
+          </div>
+        </div>
+
+        <aside class="portrait-card" aria-label="個人形象照">
+          <div class="portrait-frame">
+            <img
+              id="portraitImg"
+              src="https://img.ai365.fans/cdn-cgi/image/width=1400,quality=90,format=auto/artworks/3a33f8db-aa59-457c-87e5-12a8f12a08aa/6ik2b04xvyk.png"
+              alt="廖昱旻 Laota 個人形象照"
+            />
+          </div>
+          <div class="portrait-caption">
+            <span id="portraitCaptionLeft">廖昱旻 · Laota</span>
+            <span id="portraitCaptionRight">Backend × AI Harness</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 區塊二：職責貢獻與實戰亮點 -->
+    <section id="highlights" aria-labelledby="highlightsHeading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow" id="highlightsEyebrow">Core Contributions &amp; Highlights</span>
+          <h2 class="section-title" id="highlightsHeading">職責貢獻與實戰亮點</h2>
+          <p class="section-subtitle" id="highlightsSubtitle">
+            從高可用多鏈基礎設施、Clean Architecture 後端解耦，到 Flux 微調、ComfyUI 自動化與企業級 RAG / AI Harness 落地。
+          </p>
+        </header>
+        <div class="highlights-grid" id="highlightsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 區塊三：專業技能 -->
+    <section id="skills" aria-labelledby="skillsHeading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow" id="skillsEyebrow">Technical Stack</span>
+          <h2 class="section-title" id="skillsHeading">專業技能</h2>
+          <p class="section-subtitle" id="skillsSubtitle">
+            涵蓋後端系統架構、資料庫與雲端維運，以及 AI 工程與自動化工作流。
+          </p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="技能領域篩選" id="skillFilterBar"></div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 區塊四：職涯交流與合作 -->
+    <section id="contact" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="contact-panel">
+          <span class="section-eyebrow" id="contactEyebrow">Career &amp; Collaboration</span>
+          <h2 class="section-title" id="contactHeading">職涯交流與合作</h2>
+          <p class="hero-bio" id="contactText">
+            目前正積極探索資深後端工程師（結合自動化與 AI Harness 流程）或 AI 應用工程師的職涯機會。無論您正在尋找能扛起高併發系統穩定度的架構戰力，或是需要將 AI 技術真正工程化落地的實戰專家，都歡迎透過 LinkedIn 訊息或 Email 與我聯繫交流！
+          </p>
+          <div class="contact-actions">
+            <a href="https://www.linkedin.com/in/laota/" target="_blank" rel="noopener noreferrer" class="btn-primary" id="contactLinkedinBtn">
+              前往 LinkedIn
+            </a>
+            <a href="mailto:laota8032@gmail.com" class="btn-secondary" id="contactMailBtn">
+              寄信：laota8032@gmail.com
+            </a>
+            <button type="button" class="btn-secondary" id="copyEmailBtn">複製信箱</button>
+            <button type="button" class="btn-secondary" id="copySummaryBtn">複製職涯簡介</button>
+          </div>
+          <div class="toast-feedback" id="feedbackMessage" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 區塊五：AEO 語意化常見問答 -->
+    <section id="aeo-faq" aria-labelledby="aeoHeading">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow" id="aeoEyebrow">Answer Engine &amp; AI Summary</span>
+          <h2 class="section-title" id="aeoHeading">常見職涯與技術問答</h2>
+          <p class="section-subtitle" id="aeoSubtitle">
+            針對招募團隊、技術夥伴與 AI 搜尋引擎整理的結構化重點摘要。
+          </p>
+        </header>
+        <div class="aeo-list" id="aeoFaqList"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span id="footerLeft">© 廖昱旻 Laota · Senior Backend &amp; AI Application Engineer</span>
+      <span id="footerRight">LinkedIn: linkedin.com/in/laota · laota8032@gmail.com</span>
+    </div>
+  </footer>
+
+  <!-- 右上角「聯絡合作」彈出式表單 -->
+  <div class="modal-backdrop" id="collabModal" role="dialog" aria-modal="true" aria-labelledby="collabModalTitle" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="collabModalTitle">與我聯絡合作事項</h2>
+          <p class="modal-subtitle" id="collabModalSubtitle">填寫合作方向與需求說明，可一鍵複製或透過 Email 送出至 laota8032@gmail.com</p>
+        </div>
+        <button type="button" class="modal-close" id="collabCloseBtn" aria-label="關閉表單">✕</button>
+      </div>
+
+      <form id="collabForm" novalidate>
+        <div class="form-grid">
+          <div class="form-row-2">
+            <div class="form-field">
+              <label class="form-label" for="collabName" id="labelCollabName">您的稱呼 / 姓名 *</label>
+              <input class="form-control" type="text" id="collabName" name="name" required placeholder="例如：王小明 / Alex" />
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="collabEmail" id="labelCollabEmail">回覆信箱 *</label>
+              <input class="form-control" type="email" id="collabEmail" name="email" required placeholder="name@company.com" />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label class="form-label" for="collabOrg" id="labelCollabOrg">公司 / 團隊名稱</label>
+              <input class="form-control" type="text" id="collabOrg" name="org" placeholder="選填" />
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="collabTopic" id="labelCollabTopic">合作類型</label>
+              <select class="form-control" id="collabTopic" name="topic">
+                <option value="backend-harness" id="optTopicBackend">資深後端架構／自動化與 AI Harness</option>
+                <option value="ai-app" id="optTopicAiApp">AI 應用開發／RAG／Agent／ComfyUI</option>
+                <option value="blockchain" id="optTopicChain">區塊鏈節點維運／多鏈基礎設施</option>
+                <option value="advisory" id="optTopicAdvisory">技術顧問／系統重構與架構諮詢</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="collabMessage" id="labelCollabMessage">合作內容與時程說明 *</label>
+            <textarea class="form-control" id="collabMessage" name="message" required placeholder="請簡述專案背景、系統需求、預期時程或職涯機會細節..."></textarea>
+          </div>
+          <!-- Google Apps Script Web App 網址設定（改由背景預設常數使用，隱藏輸入欄位） -->
+          <div class="form-field" style="display: none;" aria-hidden="true">
+            <label class="form-label" for="collabGasEndpoint" id="labelCollabGasEndpoint">Google Apps Script Web App 網址（選填，若留空則僅使用信件／複製）</label>
+            <input
+              class="form-control"
+              type="url"
+              id="collabGasEndpoint"
+              name="gasEndpoint"
+              tabindex="-1"
+              placeholder="https://script.google.com/macros/s/AKfycb.../exec"
+            />
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn-primary" id="collabSubmitMailBtn">送出至試算表</button>
+          <button type="button" class="btn-secondary" id="collabOpenMailDraftBtn">開啟信件寄出</button>
+          <button type="button" class="btn-secondary" id="collabCopyFormBtn">複製表單內容</button>
+          <button type="button" class="btn-secondary" id="collabCancelBtn">取消</button>
+        </div>
+
+        <div class="modal-status" id="collabStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 類似 alert 的輕量提示橫幅 -->
+  <div class="notice-banner" id="alertBanner" role="alert" aria-live="assertive">
+    <span id="alertBannerIcon" aria-hidden="true">✓</span>
+    <span id="alertBannerText"></span>
+  </div>
+
+  <audio id="bgMusic" loop preload="none">
+    <source src="https://img.ai365.fans/artworks/3a33f8db-aa59-457c-87e5-12a8f12a08aa/p6imn02i0v.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const LINKEDIN_URL = "https://www.linkedin.com/in/laota/";
+      const EMAIL_ADDR = "laota8032@gmail.com";
+      const MAILTO_URL = "mailto:" + EMAIL_ADDR;
+      // 已部署的 GAS Web App (/exec) 網址
+      const DEFAULT_GAS_WEB_APP_URL = "https://script.google.com/macros/s/AKfycbw0eHkYlRHFFtjcQhzNu9zSW9YaFCm-DDYm_soF7CgKakhT5qMoX_VFlTP4pz71ecE/exec";
+      const PORTRAIT_URL =
+        "https://img.ai365.fans/cdn-cgi/image/width=1400,quality=90,format=auto/artworks/3a33f8db-aa59-457c-87e5-12a8f12a08aa/6ik2b04xvyk.png";
+
+      const state = {
+        theme: "dark",
+        lang: "zh-Hant",
+        musicPlaying: false,
+        skillCategory: "all",
+        submittingSheet: false,
+        modalErrorType: null
+      };
+
+      const I18N_DATA = {
+        "zh-Hant": {
+          pageTitle: "廖昱旻 Laota｜資深後端與 AI 工程化工程師",
+          seoDescription:
+            "廖昱旻（Laota）擁有近 10 年後端開發經驗，職涯橫跨高即時性遊戲伺服器、TRON 區塊鏈底層基礎設施與企業級 AI 應用自動化，專精 Go、Python、Node.js、Clean Architecture、RAG 與 AI Harness。",
+          seoKeywords:
+            "廖昱旻, Laota, 資深後端工程師, AI 應用工程師, AI Harness, Clean Architecture, TRON 節點, RAG, 向量資料庫, ComfyUI, Flux, Golang, Python",
+          brandName: "廖昱旻 · Laota",
+          nav: {
+            about: "身份背景",
+            highlights: "實戰亮點",
+            skills: "專業技能",
+            contact: "職涯交流",
+            faq: "常見問答"
+          },
+          controls: {
+            musicOff: "背景音樂：關",
+            musicOn: "背景音樂：開",
+            darkMode: "深色模式",
+            lightMode: "淺色模式",
+            langBtn: "EN",
+            collabBtn: "聯絡合作",
+            mobileCollabBtn: "合作",
+            audioPlayFail: "瀏覽器阻擋自動播放，請再點擊一次背景音樂按鈕。",
+            audioEndedStatus: "背景音樂已暫停"
+          },
+          collabModal: {
+            title: "與我聯絡合作事項",
+            subtitle: "填寫合作方向與需求說明，可一鍵複製或透過 Email 送出至 laota8032@gmail.com",
+            closeAria: "關閉表單",
+            nameLabel: "您的稱呼 / 姓名 *",
+            namePlaceholder: "例如：王小明 / Alex",
+            emailLabel: "回覆信箱 *",
+            emailPlaceholder: "name@company.com",
+            orgLabel: "公司 / 團隊名稱",
+            orgPlaceholder: "選填",
+            topicLabel: "合作類型",
+            topics: [
+              "資深後端架構／自動化與 AI Harness",
+              "AI 應用開發／RAG／Agent／ComfyUI",
+              "區塊鏈節點維運／多鏈基礎設施",
+              "技術顧問／系統重構與架構諮詢"
+            ],
+            messageLabel: "合作內容與時程說明 *",
+            messagePlaceholder: "請簡述專案背景、系統需求、預期時程或職涯機會細節...",
+            gasEndpointLabel: "Google Apps Script Web App 網址",
+            gasEndpointPlaceholder: "https://script.google.com/macros/s/AKfycb.../exec",
+            submitMailBtn: "送出至試算表",
+            openMailDraftBtn: "開啟信件寄出",
+            copyFormBtn: "複製表單內容",
+            cancelBtn: "取消",
+            errRequired: "請填寫您的稱呼、回覆信箱與合作內容說明。",
+            errEmail: "請輸入有效的電子郵件格式。",
+            errGasMissing: "尚未設定 Google Apps Script Web App 網址（/exec），請填入網址或改用「開啟信件寄出」／「複製表單內容」。",
+            errGasInvalidUrl: "Google Apps Script 網址格式不正確，請確認是否為 https://script.google.com/macros/s/.../exec。",
+            submittingSheet: "正在送出合作資訊，請稍候...",
+            sheetSuccess: "已收到您的合作資訊，我會盡快與您聯繫！",
+            sheetFail: "送出失敗，請稍後再試或改用 Email／LinkedIn 聯繫。",
+            errEmailTypo: "信箱網域似乎有拼字誤差（例如 {suggestion}），請確認後再送出。",
+            mailOpened: "已準備郵件草稿並開啟寄信程式（收件人：laota8032@gmail.com）。",
+            formCopied: "已複製合作表單內容至剪貼簿！"
+          },
+          hero: {
+            badge: "近 10 年後端架構 × AI 工程化",
+            name: "廖昱旻",
+            title: "資深後端工程師（自動化 × AI Harness）｜AI 應用工程師",
+            bio: "擁有近 10 年資訊產業後端開發經驗的資深軟體工程師，職涯橫跨高即時性遊戲伺服器（Unity / Game Server）、區塊鏈底層基礎設施，至現今的企業級 AI 應用與自動化系統。我深信優秀的技術應兼具「極致的系統穩定度」與「敏捷的商業落地能力」，致力於將 AI 工程化（AI Harness）融入開發與營運流程，大幅提升團隊交付效率與系統自動化程度。",
+            linkedinBtn: "LinkedIn 交流",
+            highlightsBtn: "查看實戰亮點",
+            portraitAlt: "廖昱旻 Laota 個人形象照",
+            portraitLeft: "廖昱旻 · Laota",
+            portraitRight: "Backend × AI Harness"
+          },
+          highlights: {
+            eyebrow: "Core Contributions & Highlights",
+            heading: "職責貢獻與實戰亮點",
+            subtitle:
+              "從高可用多鏈基礎設施、Clean Architecture 後端解耦，到 Flux 微調、ComfyUI 自動化與企業級 RAG / AI Harness 落地。",
+            items: [
+              {
+                num: "01",
+                title: "高可用區塊鏈基礎設施架構",
+                desc: "獨立架設並維運 TRON 節點與多鏈操作中介伺服器；設計智能路由與容錯切換機制，當第三方 API 發生不穩定或異常時自動切換查詢載體與自建節點，確保核心服務 24/7 不中斷運行。",
+                tags: ["TRON 節點", "多鏈中介伺服器", "智能路由", "容錯切換", "24/7 高可用"]
+              },
+              {
+                num: "02",
+                title: "企業級後端系統重構與解耦合",
+                desc: "導入 Clean Architecture 設計模式建置 RESTful API 服務，成功實現業務邏輯與底層依賴的高度解耦，顯著提升系統可維護性、測試覆蓋率與團隊協作效率。",
+                tags: ["Clean Architecture", "RESTful API", "高解耦", "可維護性", "測試覆蓋率"]
+              },
+              {
+                num: "03",
+                title: "生成式 AI 訓練與自動化產品落地",
+                desc: "具備開源模型 Flux 微調訓練實戰經驗，並整合 ComfyUI Workflow 與 Telegram Bot 打造「一鍵產圖／影音生成」自動化服務，將複雜的 AI 推論管線轉化為直覺高效的終端應用。",
+                tags: ["Flux 模型微調", "ComfyUI Workflow", "Telegram Bot", "一鍵產圖／影音"]
+              },
+              {
+                num: "04",
+                title: "AI 工程化與知識庫系統建置",
+                desc: "主導開發企業級 RAG（檢索增強生成）系統、向量資料庫與知識庫架構，並善用 AI Agent、AI Harness 與 Vibe Coding 工作流優化研發流程，縮短從原型驗證到正式上線的開發週期。",
+                tags: ["RAG", "向量資料庫", "AI Agent", "AI Harness", "Vibe Coding"]
+              }
+            ]
+          },
+          skills: {
+            eyebrow: "Technical Stack",
+            heading: "專業技能",
+            subtitle: "涵蓋後端系統架構、資料庫與雲端維運，以及 AI 工程與自動化工作流。",
+            filters: {
+              all: "全部技能",
+              backend: "後端與系統架構",
+              infra: "資料庫與雲端維運",
+              ai: "AI 工程與自動化"
+            },
+            groups: [
+              {
+                key: "backend",
+                title: "後端與系統架構",
+                items: [
+                  "Golang (Go)",
+                  "Python",
+                  "Node.js",
+                  "Clean Architecture",
+                  "RESTful API",
+                  "TCP/IP 網路通訊",
+                  "高併發與容錯架構設計"
+                ]
+              },
+              {
+                key: "infra",
+                title: "資料庫與雲端維運",
+                items: [
+                  "MySQL",
+                  "Redis",
+                  "Docker 容器化部署",
+                  "AWS EC2",
+                  "區塊鏈節點維運（TRON / Web3 Middleware）"
+                ]
+              },
+              {
+                key: "ai",
+                title: "AI 工程與自動化",
+                items: [
+                  "AI Harness 流程設計",
+                  "AI Agent 開發",
+                  "RAG 檢索增強生成",
+                  "向量資料庫（Vector DB）",
+                  "ComfyUI Workflow（圖像／影片生成）",
+                  "Flux 模型微調",
+                  "Vibe Coding 敏捷開發"
+                ]
+              }
+            ]
+          },
+          contact: {
+            eyebrow: "Career & Collaboration",
+            heading: "職涯交流與合作",
+            text: "目前正積極探索資深後端工程師（結合自動化與 AI Harness 流程）或 AI 應用工程師的職涯機會。無論您正在尋找能扛起高併發系統穩定度的架構戰力，或是需要將 AI 技術真正工程化落地的實戰專家，都歡迎透過 LinkedIn 訊息或 Email 與我聯繫交流！",
+            linkedinBtn: "前往 LinkedIn",
+            mailPrefix: "寄信：",
+            copyEmailBtn: "複製信箱",
+            copyBtn: "複製職涯簡介",
+            emailCopied: "已複製信箱：laota8032@gmail.com",
+            copied: "已複製職涯簡介至剪貼簿！",
+            copyFallbackFail: "此瀏覽器環境限制自動複製，請手動選取複製。",
+            summaryText:
+              "廖昱旻 Laota — 擁有近 10 年後端開發經驗的資深軟體工程師，橫跨遊戲伺服器、區塊鏈基礎設施與企業級 AI 應用自動化，專精 Go、Python、Node.js、Clean Architecture、TRON 高可用多鏈架構、RAG / 向量資料庫、Flux 微調、ComfyUI 與 AI Harness 流程設計。積極探索資深後端工程師（自動化 × AI Harness）或 AI 應用工程師機會。LinkedIn: https://www.linkedin.com/in/laota/ | Email: laota8032@gmail.com"
+          },
+          aeo: {
+            eyebrow: "Answer Engine & AI Summary",
+            heading: "常見職涯與技術問答",
+            subtitle: "針對招募團隊、技術夥伴與 AI 搜尋引擎整理的結構化重點摘要。",
+            faqs: [
+              {
+                q: "廖昱旻（Laota）的核心技術背景與職涯經驗為何？",
+                a: "擁有近 10 年資訊產業後端開發經驗，職涯橫跨高即時性遊戲伺服器（Unity / Game Server）、TRON 區塊鏈底層基礎設施與企業級 AI 應用自動化，兼顧系統穩定度與 AI Harness 工程化效率。"
+              },
+              {
+                q: "在後端與區塊鏈基礎設施方面有哪些代表性實戰亮點？",
+                a: "獨立架設並維運 TRON 節點與多鏈中介伺服器，設計智能路由與容錯切換確保 24/7 高可用；並導入 Clean Architecture 建置 RESTful API，實現業務邏輯與底層依賴解耦。"
+              },
+              {
+                q: "在生成式 AI 與 AI 工程化方面有哪些落地經驗？",
+                a: "具備 Flux 模型微調實戰，結合 ComfyUI Workflow 與 Telegram Bot 打造一鍵產圖／影音自動化服務，並主導企業級 RAG、向量資料庫、AI Agent 與 AI Harness 工作流落地。"
+              },
+              {
+                q: "目前尋找哪類職涯或合作機會，如何聯繫？",
+                a: "積極探索資深後端工程師（結合自動化與 AI Harness 流程）或 AI 應用工程師機會，歡迎透過 LinkedIn（https://www.linkedin.com/in/laota/）或 Email（laota8032@gmail.com）聯繫。"
+              }
+            ]
+          },
+          footer: {
+            left: "© 廖昱旻 Laota · 資深後端與 AI 應用工程師",
+            right: "LinkedIn: linkedin.com/in/laota · laota8032@gmail.com"
+          }
+        },
+        "en": {
+          pageTitle: "Laota (廖昱旻)｜Senior Backend & AI Harness Engineer",
+          seoDescription:
+            "Laota has nearly 10 years of backend engineering experience across real-time game servers, TRON blockchain infrastructure, and enterprise AI automation, specializing in Go, Python, Node.js, Clean Architecture, RAG, and AI Harness.",
+          seoKeywords:
+            "Laota, 廖昱旻, Senior Backend Engineer, AI Application Engineer, AI Harness, Clean Architecture, TRON Node, RAG, Vector Database, ComfyUI, Flux, Golang, Python",
+          brandName: "Laota · 廖昱旻",
+          nav: {
+            about: "About",
+            highlights: "Highlights",
+            skills: "Skills",
+            contact: "Contact",
+            faq: "FAQ"
+          },
+          controls: {
+            musicOff: "Music: Off",
+            musicOn: "Music: On",
+            darkMode: "Dark Mode",
+            lightMode: "Light Mode",
+            langBtn: "中文",
+            collabBtn: "Collaborate",
+            mobileCollabBtn: "Collab",
+            audioPlayFail: "Autoplay was blocked by the browser. Click the music button again to play.",
+            audioEndedStatus: "Background music paused"
+          },
+          collabModal: {
+            title: "Collaboration & Inquiry",
+            subtitle: "Share your project goals or role details to submit to Google Sheets, open email, or copy.",
+            closeAria: "Close modal",
+            nameLabel: "Your Name *",
+            namePlaceholder: "e.g. Alex Chen",
+            emailLabel: "Reply Email *",
+            emailPlaceholder: "name@company.com",
+            orgLabel: "Company / Team",
+            orgPlaceholder: "Optional",
+            topicLabel: "Inquiry Type",
+            topics: [
+              "Senior Backend (Automation & AI Harness)",
+              "AI Applications / RAG / Agent / ComfyUI",
+              "Blockchain Nodes & Multi-Chain Infra",
+              "Technical Advisory & System Refactoring"
+            ],
+            messageLabel: "Details & Timeline *",
+            messagePlaceholder: "Describe your project scope, system requirements, timeline, or role opportunity...",
+            gasEndpointLabel: "Google Apps Script Web App URL",
+            gasEndpointPlaceholder: "https://script.google.com/macros/s/AKfycb.../exec",
+            submitMailBtn: "Send to Sheet",
+            openMailDraftBtn: "Open Email Draft",
+            copyFormBtn: "Copy Form Text",
+            cancelBtn: "Cancel",
+            errRequired: "Please fill in your name, reply email, and inquiry details.",
+            errEmail: "Please enter a valid email address.",
+            errGasMissing: "Google Apps Script Web App URL (/exec) is missing. Enter a URL or use Email / Copy.",
+            errGasInvalidUrl: "Invalid Google Apps Script URL. Please ensure it starts with https://script.google.com/macros/s/.",
+            submittingSheet: "Submitting your inquiry, please wait...",
+            sheetSuccess: "Your inquiry has been sent. I will get back to you soon!",
+            sheetFail: "Submission failed. Please try again or reach out via email or LinkedIn.",
+            errEmailTypo: "Did you mean {suggestion}? Please check your email address before submitting.",
+            mailOpened: "Email draft prepared for laota8032@gmail.com.",
+            formCopied: "Form summary copied to clipboard!"
+          },
+          hero: {
+            badge: "~10 Yrs Backend Architecture × AI Harness",
+            name: "Laota",
+            title: "Senior Backend Engineer (Automation × AI Harness)｜AI Application Engineer",
+            bio: "Senior software engineer with nearly 10 years of backend experience across real-time game servers (Unity / Game Server), blockchain infrastructure, and enterprise AI applications & automation. I believe great engineering pairs rock-solid system stability with pragmatic business delivery—embedding AI Harness into development and operations to boost delivery velocity and automation.",
+            linkedinBtn: "Connect on LinkedIn",
+            highlightsBtn: "View Highlights",
+            portraitAlt: "Laota portrait",
+            portraitLeft: "Laota · 廖昱旻",
+            portraitRight: "Backend × AI Harness"
+          },
+          highlights: {
+            eyebrow: "Core Contributions & Highlights",
+            heading: "Key Contributions & Highlights",
+            subtitle:
+              "From high-availability multi-chain infrastructure and Clean Architecture decoupling to Flux fine-tuning, ComfyUI automation, and enterprise RAG / AI Harness.",
+            items: [
+              {
+                num: "01",
+                title: "High-Availability Blockchain Infrastructure",
+                desc: "Independently deployed and maintained TRON nodes and multi-chain middleware with smart routing and automatic failover when third-party APIs degrade, keeping core services running 24/7.",
+                tags: ["TRON Nodes", "Multi-Chain Middleware", "Smart Routing", "Failover", "24/7 HA"]
+              },
+              {
+                num: "02",
+                title: "Enterprise Backend Refactoring & Decoupling",
+                desc: "Adopted Clean Architecture for RESTful API services to decouple business logic from external dependencies, improving maintainability, test coverage, and team collaboration.",
+                tags: ["Clean Architecture", "RESTful API", "Decoupling", "Maintainability", "Test Coverage"]
+              },
+              {
+                num: "03",
+                title: "Generative AI Training & Automated Products",
+                desc: "Hands-on experience fine-tuning open-source Flux models and integrating ComfyUI workflows with Telegram Bots for one-click image and video generation pipelines.",
+                tags: ["Flux Fine-Tuning", "ComfyUI Workflow", "Telegram Bot", "Image / Video Gen"]
+              },
+              {
+                num: "04",
+                title: "AI Engineering & Knowledge Systems",
+                desc: "Led enterprise RAG (Retrieval-Augmented Generation) systems, vector databases, and knowledge architectures while leveraging AI Agents, AI Harness, and Vibe Coding to shorten idea-to-production cycles.",
+                tags: ["RAG", "Vector DB", "AI Agent", "AI Harness", "Vibe Coding"]
+              }
+            ]
+          },
+          skills: {
+            eyebrow: "Technical Stack",
+            heading: "Technical Skills",
+            subtitle: "Backend architecture, databases & cloud operations, and AI engineering & automation.",
+            filters: {
+              all: "All Skills",
+              backend: "Backend & Architecture",
+              infra: "Database & Cloud Ops",
+              ai: "AI & Automation"
+            },
+            groups: [
+              {
+                key: "backend",
+                title: "Backend & System Architecture",
+                items: [
+                  "Golang (Go)",
+                  "Python",
+                  "Node.js",
+                  "Clean Architecture",
+                  "RESTful API",
+                  "TCP/IP Networking",
+                  "High Concurrency & Fault Tolerance"
+                ]
+              },
+              {
+                key: "infra",
+                title: "Database & Cloud Operations",
+                items: [
+                  "MySQL",
+                  "Redis",
+                  "Docker Deployment",
+                  "AWS EC2",
+                  "Blockchain Node Ops (TRON / Web3 Middleware)"
+                ]
+              },
+              {
+                key: "ai",
+                title: "AI Engineering & Automation",
+                items: [
+                  "AI Harness Workflow Design",
+                  "AI Agent Development",
+                  "RAG (Retrieval-Augmented Generation)",
+                  "Vector Database (Vector DB)",
+                  "ComfyUI Workflow (Image / Video)",
+                  "Flux Model Fine-Tuning",
+                  "Vibe Coding Agile Workflow"
+                ]
+              }
+            ]
+          },
+          contact: {
+            eyebrow: "Career & Collaboration",
+            heading: "Career & Collaboration",
+            text: "Actively exploring Senior Backend Engineer (Automation & AI Harness) or AI Application Engineer opportunities. Whether you need high-concurrency stability or practical AI engineering execution, feel free to reach out on LinkedIn or by email!",
+            linkedinBtn: "Open LinkedIn",
+            mailPrefix: "Email: ",
+            copyEmailBtn: "Copy Email",
+            copyBtn: "Copy Bio Summary",
+            emailCopied: "Copied email: laota8032@gmail.com",
+            copied: "Career summary copied to clipboard!",
+            copyFallbackFail: "Automatic copy is restricted in this browser. Please copy manually.",
+            summaryText:
+              "Laota (廖昱旻) — Senior Software Engineer (~10 yrs backend experience across game servers, blockchain infrastructure, enterprise AI apps & automation): Go / Python / Node.js, Clean Architecture, TRON high-availability multi-chain architecture, RAG / Vector DB, Flux fine-tuning, ComfyUI workflows & AI Harness design. Open to Senior Backend (Automation & AI Harness) or AI Application Engineer roles. LinkedIn: https://www.linkedin.com/in/laota/ | Email: laota8032@gmail.com"
+          },
+          aeo: {
+            eyebrow: "Answer Engine & AI Summary",
+            heading: "Career & Technical FAQ",
+            subtitle: "Structured answers tailored for hiring teams, engineering peers, and answer engines.",
+            faqs: [
+              {
+                q: "What is Laota's career background and core engineering strength?",
+                a: "Nearly 10 years of backend engineering experience across real-time game servers (Unity / Game Server), TRON blockchain infrastructure, and enterprise AI applications & automation, pairing 24/7 stability with AI Harness acceleration."
+              },
+              {
+                q: "What are key highlights in backend and blockchain architecture?",
+                a: "Independently deployed and maintained TRON nodes and multi-chain middleware with smart routing and automatic failover for 24/7 availability, alongside Clean Architecture RESTful APIs for strong decoupling and testability."
+              },
+              {
+                q: "What hands-on experience does Laota have in AI engineering and automation?",
+                a: "Experienced in Flux model fine-tuning, ComfyUI workflows integrated with Telegram Bots for one-click image/video generation, and enterprise RAG systems, vector databases, AI Agents, and AI Harness workflows."
+              },
+              {
+                q: "What roles is Laota exploring and how to get in touch?",
+                a: "Actively exploring Senior Backend Engineer (Automation & AI Harness) or AI Application Engineer roles. Reach out via LinkedIn (https://www.linkedin.com/in/laota/) or email (laota8032@gmail.com)."
+              }
+            ]
+          },
+          footer: {
+            left: "© Laota (廖昱旻) · Senior Backend & AI Application Engineer",
+            right: "LinkedIn: linkedin.com/in/laota · laota8032@gmail.com"
+          }
+        }
+      };
+
+      function setText(id, value) {
+        var el = document.getElementById(id);
+        if (el) el.textContent = value;
+      }
+
+      function syncSeoAndStructuredData(lang) {
+        var t = I18N_DATA[lang];
+        var metaDesc = document.getElementById("seoMetaDescription");
+        var metaKeywords = document.getElementById("seoMetaKeywords");
+        var ogTitle = document.getElementById("ogMetaTitle");
+        var ogDesc = document.getElementById("ogMetaDescription");
+        var twTitle = document.getElementById("twitterMetaTitle");
+        var twDesc = document.getElementById("twitterMetaDescription");
+        var jsonLdEl = document.getElementById("jsonLdGraph");
+
+        if (metaDesc) metaDesc.setAttribute("content", t.seoDescription);
+        if (metaKeywords) metaKeywords.setAttribute("content", t.seoKeywords);
+        if (ogTitle) ogTitle.setAttribute("content", t.pageTitle);
+        if (ogDesc) ogDesc.setAttribute("content", t.seoDescription);
+        if (twTitle) twTitle.setAttribute("content", t.pageTitle);
+        if (twDesc) twDesc.setAttribute("content", t.contact.text);
+
+        if (jsonLdEl) {
+          var faqEntities = t.aeo.faqs.map(function (item) {
+            return {
+              "@type": "Question",
+              "name": item.q,
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": item.a
+              }
+            };
+          });
+
+          var graphPayload = {
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Person",
+                "@id": LINKEDIN_URL + "#person",
+                "name": t.hero.name,
+                "alternateName": ["Laota", "廖昱旻"],
+                "jobTitle": lang === "en" ? "Senior Backend & AI Application Engineer" : "資深後端與 AI 應用工程師",
+                "description": t.seoDescription,
+                "url": LINKEDIN_URL,
+                "email": MAILTO_URL,
+                "image": PORTRAIT_URL,
+                "sameAs": [LINKEDIN_URL],
+                "knowsAbout": [
+                  "Golang",
+                  "Python",
+                  "Node.js",
+                  "Clean Architecture",
+                  "RESTful API",
+                  "TCP/IP",
+                  "MySQL",
+                  "Redis",
+                  "Docker",
+                  "AWS EC2",
+                  "TRON Blockchain Node",
+                  "AI Harness",
+                  "AI Agent",
+                  "RAG",
+                  "Vector Database",
+                  "ComfyUI Workflow",
+                  "Flux Fine-Tuning",
+                  "Vibe Coding"
+                ]
+              },
+              {
+                "@type": "ProfilePage",
+                "@id": LINKEDIN_URL + "#profilepage",
+                "name": t.pageTitle,
+                "mainEntity": {
+                  "@id": LINKEDIN_URL + "#person"
+                },
+                "inLanguage": lang
+              },
+              {
+                "@type": "FAQPage",
+                "@id": LINKEDIN_URL + "#faq",
+                "mainEntity": faqEntities
+              }
+            ]
+          };
+
+          jsonLdEl.textContent = JSON.stringify(graphPayload);
+        }
+      }
+
+      function applyTheme(theme) {
+        state.theme = theme === "light" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", state.theme);
+        var isDark = state.theme === "dark";
+        var t = I18N_DATA[state.lang].controls;
+
+        setText("themeIcon", isDark ? "☾" : "☀");
+        setText("themeLabel", isDark ? t.darkMode : t.lightMode);
+        setText("mobileThemeBtn", isDark ? "☾" : "☀");
+
+        var desktopThemeBtn = document.getElementById("themeToggleBtn");
+        if (desktopThemeBtn) {
+          desktopThemeBtn.setAttribute("aria-pressed", String(isDark));
+          desktopThemeBtn.classList.toggle("is-active", isDark);
+        }
+      }
+
+      function updateMusicLabels() {
+        var t = I18N_DATA[state.lang].controls;
+        var label = state.musicPlaying ? t.musicOn : t.musicOff;
+        setText("musicIcon", state.musicPlaying ? "♫" : "♪");
+        setText("musicLabel", label);
+        setText("mobileMusicBtn", state.musicPlaying ? "♫" : "♪");
+
+        var btn = document.getElementById("musicToggleBtn");
+        var mBtn = document.getElementById("mobileMusicBtn");
+        if (btn) {
+          btn.setAttribute("aria-pressed", String(state.musicPlaying));
+          btn.classList.toggle("is-active", state.musicPlaying);
+        }
+        if (mBtn) {
+          mBtn.setAttribute("aria-pressed", String(state.musicPlaying));
+          mBtn.classList.toggle("is-active", state.musicPlaying);
+        }
+      }
+
+      function renderHighlights() {
+        var grid = document.getElementById("highlightsGrid");
+        if (!grid) return;
+        grid.innerHTML = "";
+
+        I18N_DATA[state.lang].highlights.items.forEach(function (item) {
+          var card = document.createElement("article");
+          card.className = "highlight-card";
+
+          var topDiv = document.createElement("div");
+          var numEl = document.createElement("span");
+          numEl.className = "highlight-num";
+          numEl.textContent = item.num;
+
+          var titleEl = document.createElement("h3");
+          titleEl.className = "highlight-title";
+          titleEl.textContent = item.title;
+
+          var descEl = document.createElement("p");
+          descEl.className = "highlight-desc";
+          descEl.textContent = item.desc;
+
+          topDiv.appendChild(numEl);
+          topDiv.appendChild(titleEl);
+          topDiv.appendChild(descEl);
+
+          var tagsDiv = document.createElement("div");
+          tagsDiv.className = "tag-list";
+          item.tags.forEach(function (tag) {
+            var span = document.createElement("span");
+            span.className = "tag-chip";
+            span.textContent = tag;
+            tagsDiv.appendChild(span);
+          });
+
+          card.appendChild(topDiv);
+          card.appendChild(tagsDiv);
+          grid.appendChild(card);
+        });
+      }
+
+      function renderSkillFilterBar() {
+        var bar = document.getElementById("skillFilterBar");
+        if (!bar) return;
+        bar.innerHTML = "";
+
+        var filters = I18N_DATA[state.lang].skills.filters;
+        var keys = ["all", "backend", "infra", "ai"];
+
+        keys.forEach(function (key) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "filter-btn" + (state.skillCategory === key ? " active" : "");
+          btn.textContent = filters[key];
+          btn.addEventListener("click", function () {
+            state.skillCategory = key;
+            renderSkillFilterBar();
+            renderSkills();
+          });
+          bar.appendChild(btn);
+        });
+      }
+
+      function renderSkills() {
+        var grid = document.getElementById("skillsGrid");
+        if (!grid) return;
+        grid.innerHTML = "";
+
+        var groups = I18N_DATA[state.lang].skills.groups.filter(function (g) {
+          return state.skillCategory === "all" || g.key === state.skillCategory;
+        });
+
+        groups.forEach(function (group) {
+          var card = document.createElement("article");
+          card.className = "skill-card";
+
+          var titleEl = document.createElement("h3");
+          titleEl.className = "skill-card-title";
+          titleEl.textContent = group.title;
+
+          var listEl = document.createElement("div");
+          listEl.className = "skill-items";
+          group.items.forEach(function (skillName) {
+            var pill = document.createElement("span");
+            pill.className = "skill-pill";
+            pill.textContent = skillName;
+            listEl.appendChild(pill);
+          });
+
+          card.appendChild(titleEl);
+          card.appendChild(listEl);
+          grid.appendChild(card);
+        });
+      }
+
+      function renderAeoFaq() {
+        var listEl = document.getElementById("aeoFaqList");
+        if (!listEl) return;
+        listEl.innerHTML = "";
+
+        I18N_DATA[state.lang].aeo.faqs.forEach(function (entry) {
+          var article = document.createElement("article");
+          article.className = "aeo-item";
+
+          var qEl = document.createElement("h3");
+          qEl.className = "aeo-question";
+          qEl.textContent = entry.q;
+
+          var aEl = document.createElement("p");
+          aEl.className = "aeo-answer";
+          aEl.textContent = entry.a;
+
+          article.appendChild(qEl);
+          article.appendChild(aEl);
+          listEl.appendChild(article);
+        });
+      }
+
+      function applyLanguage(lang) {
+        state.lang = I18N_DATA[lang] ? lang : "zh-Hant";
+        var t = I18N_DATA[state.lang];
+
+        document.documentElement.lang = state.lang;
+        document.title = t.pageTitle;
+
+        setText("brandName", t.brandName);
+        setText("navAbout", t.nav.about);
+        setText("navHighlights", t.nav.highlights);
+        setText("navSkills", t.nav.skills);
+        setText("navContact", t.nav.contact);
+        setText("navFaq", t.nav.faq);
+
+        setText("mNavAbout", t.nav.about);
+        setText("mNavHighlights", t.nav.highlights);
+        setText("mNavSkills", t.nav.skills);
+        setText("mNavContact", t.nav.contact);
+        setText("mNavFaq", t.nav.faq);
+
+        setText("langLabel", t.controls.langBtn);
+        setText("mobileLangBtn", t.controls.langBtn);
+        setText("collabBtnLabel", t.controls.collabBtn);
+        setText("mobileCollabLabel", t.controls.mobileCollabBtn);
+
+        var cm = t.collabModal;
+        setText("collabModalTitle", cm.title);
+        setText("collabModalSubtitle", cm.subtitle);
+        setText("labelCollabName", cm.nameLabel);
+        setText("labelCollabEmail", cm.emailLabel);
+        setText("labelCollabOrg", cm.orgLabel);
+        setText("labelCollabTopic", cm.topicLabel);
+        var topicSelect = document.getElementById("collabTopic");
+        if (topicSelect && Array.isArray(cm.topics)) {
+          var prevTopicIdx = topicSelect.selectedIndex;
+          Array.prototype.forEach.call(topicSelect.options, function (opt, idx) {
+            if (cm.topics[idx]) opt.textContent = cm.topics[idx];
+          });
+          if (prevTopicIdx >= 0) topicSelect.selectedIndex = prevTopicIdx;
+        }
+        setText("labelCollabMessage", cm.messageLabel);
+        setText("labelCollabGasEndpoint", cm.gasEndpointLabel);
+        setText("collabSubmitMailBtn", cm.submitMailBtn);
+        setText("collabOpenMailDraftBtn", cm.openMailDraftBtn);
+        setText("collabCopyFormBtn", cm.copyFormBtn);
+        setText("collabCancelBtn", cm.cancelBtn);
+
+        var closeBtn = document.getElementById("collabCloseBtn");
+        if (closeBtn) closeBtn.setAttribute("aria-label", cm.closeAria);
+
+        var nameInput = document.getElementById("collabName");
+        var emailInput = document.getElementById("collabEmail");
+        var orgInput = document.getElementById("collabOrg");
+        var msgInput = document.getElementById("collabMessage");
+        if (nameInput) nameInput.setAttribute("placeholder", cm.namePlaceholder);
+        if (emailInput) emailInput.setAttribute("placeholder", cm.emailPlaceholder);
+        if (orgInput) orgInput.setAttribute("placeholder", cm.orgPlaceholder);
+        if (msgInput) msgInput.setAttribute("placeholder", cm.messagePlaceholder);
+
+        setText("heroBadge", t.hero.badge);
+        setText("heroName", t.hero.name);
+        setText("heroTitle", t.hero.title);
+        setText("heroBio", t.hero.bio);
+        setText("heroLinkedinBtn", t.hero.linkedinBtn);
+        setText("heroHighlightsBtn", t.hero.highlightsBtn);
+        setText("portraitCaptionLeft", t.hero.portraitLeft);
+        setText("portraitCaptionRight", t.hero.portraitRight);
+
+        var portraitImg = document.getElementById("portraitImg");
+        if (portraitImg) portraitImg.setAttribute("alt", t.hero.portraitAlt);
+
+        setText("highlightsEyebrow", t.highlights.eyebrow);
+        setText("highlightsHeading", t.highlights.heading);
+        setText("highlightsSubtitle", t.highlights.subtitle);
+
+        setText("skillsEyebrow", t.skills.eyebrow);
+        setText("skillsHeading", t.skills.heading);
+        setText("skillsSubtitle", t.skills.subtitle);
+
+        setText("contactEyebrow", t.contact.eyebrow);
+        setText("contactHeading", t.contact.heading);
+        setText("contactText", t.contact.text);
+        setText("contactLinkedinBtn", t.contact.linkedinBtn);
+        setText("contactMailBtn", t.contact.mailPrefix + EMAIL_ADDR);
+        setText("copyEmailBtn", t.contact.copyEmailBtn);
+        setText("copySummaryBtn", t.contact.copyBtn);
+
+        setText("aeoEyebrow", t.aeo.eyebrow);
+        setText("aeoHeading", t.aeo.heading);
+        setText("aeoSubtitle", t.aeo.subtitle);
+
+        setText("footerLeft", t.footer.left);
+        setText("footerRight", t.footer.right);
+
+        updateMusicLabels();
+        applyTheme(state.theme);
+        renderHighlights();
+        renderSkillFilterBar();
+        renderSkills();
+        renderAeoFaq();
+        syncSeoAndStructuredData(state.lang);
+      }
+
+      var noticeTimer = null;
+
+      function showAlertNotice(msg, isError) {
+        var banner = document.getElementById("alertBanner");
+        var iconEl = document.getElementById("alertBannerIcon");
+        var textEl = document.getElementById("alertBannerText");
+        if (!banner || !textEl) return;
+
+        textEl.textContent = msg;
+        if (iconEl) iconEl.textContent = isError ? "!" : "✓";
+        banner.classList.toggle("is-error", Boolean(isError));
+        banner.classList.add("open");
+
+        if (noticeTimer) {
+          clearTimeout(noticeTimer);
+        }
+        noticeTimer = setTimeout(function () {
+          banner.classList.remove("open");
+        }, 3200);
+      }
+
+      function setModalButtonsDisabled(disabled) {
+        var modalCard = document.querySelector("#collabModal .modal-card");
+        if (!modalCard) return;
+        var buttons = modalCard.querySelectorAll("button");
+        Array.prototype.forEach.call(buttons, function (btn) {
+          btn.disabled = Boolean(disabled);
+        });
+      }
+
+      function showToast(msg, isError) {
+        var el = document.getElementById("feedbackMessage");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.toggle("is-error", Boolean(isError));
+      }
+
+      function setModalStatus(msg, isError, errorType) {
+        var el = document.getElementById("collabStatus");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.toggle("is-error", Boolean(isError));
+        state.modalErrorType = isError ? (errorType || "general") : null;
+      }
+
+      function clearModalErrorIfType(targetType) {
+        if (state.modalErrorType === targetType) {
+          setModalStatus("", false, null);
+        }
+      }
+
+      function openCollabModal() {
+        var modal = document.getElementById("collabModal");
+        if (!modal) return;
+        state.submittingSheet = false;
+        setModalButtonsDisabled(false);
+        setModalStatus("", false, null);
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+        var nameInput = document.getElementById("collabName");
+        if (nameInput) nameInput.focus();
+      }
+
+      function closeCollabModal() {
+        var modal = document.getElementById("collabModal");
+        if (!modal) return;
+        state.submittingSheet = false;
+        setModalButtonsDisabled(false);
+        modal.classList.remove("open");
+        modal.setAttribute("aria-hidden", "true");
+        setModalStatus("", false, null);
+      }
+
+      function isValidEmailAddress(email) {
+        var trimmed = String(email || "").trim();
+        if (!trimmed || trimmed.length > 254) return false;
+        // 避免連續點號、開頭或結尾點號，並要求合法本機端與頂級網域
+        var emailRegex = /^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)+$/;
+        if (!emailRegex.test(trimmed)) return false;
+
+        var parts = trimmed.split("@");
+        if (parts.length !== 2) return false;
+        var localPart = parts[0];
+        var domainPart = parts[1].toLowerCase();
+
+        if (localPart.indexOf("..") !== -1 || domainPart.indexOf("..") !== -1) {
+          return false;
+        }
+        return true;
+      }
+
+      function detectEmailDomainTypo(email) {
+        var trimmed = String(email || "").trim().toLowerCase();
+        var atIdx = trimmed.indexOf("@");
+        if (atIdx === -1) return null;
+
+        var localPart = trimmed.slice(0, atIdx);
+        var domainPart = trimmed.slice(atIdx + 1);
+        var typoMap = {
+          "gmial.com": "gmail.com",
+          "gamil.com": "gmail.com",
+          "gmai.com": "gmail.com",
+          "gnail.com": "gmail.com",
+          "gmail.con": "gmail.com",
+          "gmail.co": "gmail.com",
+          "hotmial.com": "hotmail.com",
+          "hotmai.com": "hotmail.com",
+          "hotmail.con": "hotmail.com",
+          "yaho.com": "yahoo.com",
+          "yahoo.con": "yahoo.com",
+          "yhoo.com": "yahoo.com",
+          "outlok.com": "outlook.com",
+          "outlook.con": "outlook.com",
+          "icloud.con": "icloud.com"
+        };
+
+        if (typoMap[domainPart]) {
+          return localPart + "@" + typoMap[domainPart];
+        }
+        return null;
+      }
+
+      function validateAndBuildCollabPayload(options) {
+        var opts = options || {};
+        var cm = I18N_DATA[state.lang].collabModal;
+        var c = I18N_DATA[state.lang].contact;
+        var nameInput = document.getElementById("collabName");
+        var emailInput = document.getElementById("collabEmail");
+        var msgInput = document.getElementById("collabMessage");
+        var nameVal = (nameInput.value || "").trim();
+        var emailVal = (emailInput.value || "").trim();
+        var orgVal = (document.getElementById("collabOrg").value || "").trim();
+        var topicSelect = document.getElementById("collabTopic");
+        var topicKey = topicSelect ? topicSelect.value : "";
+        var topicText = topicSelect ? topicSelect.options[topicSelect.selectedIndex].textContent : "";
+        var msgVal = (msgInput.value || "").trim();
+        var gasUrl = (DEFAULT_GAS_WEB_APP_URL || "").trim();
+
+        if (!nameVal || !emailVal || !msgVal) {
+          setModalStatus(cm.errRequired, true, "required");
+          return null;
+        }
+
+        if (!isValidEmailAddress(emailVal)) {
+          setModalStatus(cm.errEmail, true, "email");
+          if (emailInput) emailInput.focus();
+          return null;
+        }
+
+        var suggestedEmail = !opts.allowTypoOverride ? detectEmailDomainTypo(emailVal) : null;
+        if (suggestedEmail) {
+          setModalStatus(cm.errEmailTypo.replace("{suggestion}", suggestedEmail), true, "email");
+          if (emailInput) emailInput.focus();
+          return null;
+        }
+
+        var bodyLines = [
+          (state.lang === "en" ? "Name: " : "姓名／稱呼：") + nameVal,
+          (state.lang === "en" ? "Reply Email: " : "回覆信箱：") + emailVal,
+          (state.lang === "en" ? "Organization: " : "公司／團隊：") + (orgVal || "-"),
+          (state.lang === "en" ? "Topic: " : "合作類型：") + topicText,
+          "",
+          (state.lang === "en" ? "Details:" : "合作內容說明："),
+          msgVal
+        ];
+
+        return {
+          name: nameVal,
+          email: emailVal,
+          organization: orgVal,
+          topicKey: topicKey,
+          topic: topicText,
+          message: msgVal,
+          lang: state.lang,
+          source: "Laota Brand Site",
+          gasUrl: gasUrl,
+          subject: (state.lang === "en" ? "[Collaboration] " : "【合作洽詢】") + topicText + " - " + nameVal,
+          body: bodyLines.join("\n"),
+          copySuccessMsg: cm.formCopied,
+          copyFailMsg: c.copyFallbackFail,
+          mailOpenedMsg: cm.mailOpened
+        };
+      }
+
+      /**
+       * 送出表單至 Google Apps Script Web App
+       * 說明：GAS Web App 跨網域（CORS）呼叫時，使用 `Content-Type: text/plain;charset=utf-8`
+       * 可避免瀏覽器送出額外的 OPTIONS preflight 請求導致 GAS 端回傳 405/CORS 阻擋；
+       * 若部署設定為「任何人皆可存取」，一般 fetch 可讀取回應；若遇到沙箱/CORS 限制，
+       * 則退回 `mode: "no-cors"` 送出請求（不透明回應但資料仍可抵達 GAS `doPost`）。
+       */
+      function submitToGoogleSheet(payload) {
+        var cm = I18N_DATA[state.lang].collabModal;
+        if (state.submittingSheet) return;
+
+        if (!payload.gasUrl) {
+          setModalStatus(cm.errGasMissing, true, "submit");
+          return;
+        }
+
+        if (!/^https:\/\/script\.google\.com\/macros\/s\/.+/i.test(payload.gasUrl)) {
+          setModalStatus(cm.errGasInvalidUrl, true, "submit");
+          return;
+        }
+
+        var submitBtn = document.getElementById("collabSubmitMailBtn");
+        state.submittingSheet = true;
+        setModalButtonsDisabled(true);
+        if (submitBtn) submitBtn.disabled = true;
+        setModalStatus(cm.submittingSheet, false, null);
+
+        var requestBody = JSON.stringify({
+          timestamp: new Date().toISOString(),
+          name: payload.name,
+          email: payload.email,
+          organization: payload.organization,
+          topicKey: payload.topicKey,
+          topic: payload.topic,
+          message: payload.message,
+          lang: payload.lang,
+          source: payload.source
+        });
+
+        function finishSubmit(ok, customMsg) {
+          state.submittingSheet = false;
+          setModalButtonsDisabled(false);
+          if (submitBtn) submitBtn.disabled = false;
+          if (ok) {
+            var successMsg = customMsg || cm.sheetSuccess;
+            var collabFormEl = document.getElementById("collabForm");
+            if (collabFormEl) collabFormEl.reset();
+            closeCollabModal();
+            showToast(successMsg, false);
+            showAlertNotice(successMsg, false);
+          } else {
+            var failMsg = customMsg || cm.sheetFail;
+            setModalStatus(failMsg, true, "submit");
+          }
+        }
+
+        fetch(payload.gasUrl, {
+          method: "POST",
+          headers: {
+            "Content-Type": "text/plain;charset=utf-8"
+          },
+          body: requestBody
+        })
+          .then(function (res) {
+            if (!res.ok) {
+              throw new Error("HTTP " + res.status);
+            }
+            return res.text();
+          })
+          .then(function (rawText) {
+            try {
+              var parsed = JSON.parse(rawText);
+              if (parsed && parsed.ok === false) {
+                finishSubmit(false, parsed.message || cm.sheetFail);
+                return;
+              }
+            } catch (parseErr) {
+              // 若回傳非純 JSON 字串但 HTTP 200 仍視為已送達
+            }
+            finishSubmit(true, cm.sheetSuccess);
+          })
+          .catch(function () {
+            // 針對部分瀏覽器或預覽環境對 GAS 重新導向的 CORS 限制，改以 no-cors 發送確保資料寫入
+            fetch(payload.gasUrl, {
+              method: "POST",
+              mode: "no-cors",
+              headers: {
+                "Content-Type": "text/plain;charset=utf-8"
+              },
+              body: requestBody
+            })
+              .then(function () {
+                finishSubmit(true, cm.sheetSuccess);
+              })
+              .catch(function () {
+                finishSubmit(false, cm.sheetFail);
+              });
+          });
+      }
+
+      function copyToClipboard(text, successMsg, failMsg, onDone) {
+        function finish(ok) {
+          if (typeof onDone === "function") {
+            onDone(ok);
+          } else if (ok) {
+            showToast(successMsg, false);
+          } else {
+            showToast(failMsg, true);
+          }
+        }
+
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          navigator.clipboard
+            .writeText(text)
+            .then(function () {
+              finish(true);
+            })
+            .catch(function () {
+              fallbackCopy(text, finish);
+            });
+        } else {
+          fallbackCopy(text, finish);
+        }
+      }
+
+      function fallbackCopy(text, onDone) {
+        try {
+          var textarea = document.createElement("textarea");
+          textarea.value = text;
+          textarea.setAttribute("readonly", "");
+          textarea.style.position = "fixed";
+          textarea.style.opacity = "0";
+          document.body.appendChild(textarea);
+          textarea.select();
+          var ok = document.execCommand("copy");
+          document.body.removeChild(textarea);
+          onDone(ok);
+        } catch (e) {
+          onDone(false);
+        }
+      }
+
+      function toggleMusic() {
+        var audio = document.getElementById("bgMusic");
+        var statusEl = document.getElementById("mobileAudioStatus");
+        if (!audio) return;
+
+        if (!state.musicPlaying) {
+          var playPromise = audio.play();
+          if (playPromise && typeof playPromise.then === "function") {
+            playPromise
+              .then(function () {
+                state.musicPlaying = true;
+                updateMusicLabels();
+                if (statusEl) statusEl.textContent = "";
+              })
+              .catch(function () {
+                state.musicPlaying = false;
+                updateMusicLabels();
+                if (statusEl) statusEl.textContent = I18N_DATA[state.lang].controls.audioPlayFail;
+                showToast(I18N_DATA[state.lang].controls.audioPlayFail, true);
+              });
+          } else {
+            state.musicPlaying = true;
+            updateMusicLabels();
+          }
+        } else {
+          audio.pause();
+          state.musicPlaying = false;
+          updateMusicLabels();
+        }
+      }
+
+      function initEvents() {
+        var portraitImg = document.getElementById("portraitImg");
+        if (portraitImg) {
+          portraitImg.addEventListener("error", function () {
+            portraitImg.src =
+              "https://placehold.co/800x840/172033/38bdf8?text=Laota+%E5%BB%96%E6%98%B1%E6%97%BB";
+          });
+        }
+
+        ["themeToggleBtn", "mobileThemeBtn"].forEach(function (id) {
+          var btn = document.getElementById(id);
+          if (btn) {
+            btn.addEventListener("click", function () {
+              applyTheme(state.theme === "dark" ? "light" : "dark");
+            });
+          }
+        });
+
+        ["langToggleBtn", "mobileLangBtn"].forEach(function (id) {
+          var btn = document.getElementById(id);
+          if (btn) {
+            btn.addEventListener("click", function () {
+              applyLanguage(state.lang === "zh-Hant" ? "en" : "zh-Hant");
+            });
+          }
+        });
+
+        ["musicToggleBtn", "mobileMusicBtn"].forEach(function (id) {
+          var btn = document.getElementById(id);
+          if (btn) {
+            btn.addEventListener("click", toggleMusic);
+          }
+        });
+
+        var menuBtn = document.getElementById("mobileMenuBtn");
+        var drawer = document.getElementById("mobileDrawer");
+        if (menuBtn && drawer) {
+          menuBtn.addEventListener("click", function () {
+            var isOpen = drawer.classList.toggle("open");
+            menuBtn.setAttribute("aria-expanded", String(isOpen));
+          });
+
+          drawer.querySelectorAll("a").forEach(function (link) {
+            link.addEventListener("click", function () {
+              drawer.classList.remove("open");
+              menuBtn.setAttribute("aria-expanded", "false");
+            });
+          });
+        }
+
+        var copyEmailBtn = document.getElementById("copyEmailBtn");
+        if (copyEmailBtn) {
+          copyEmailBtn.addEventListener("click", function () {
+            var c = I18N_DATA[state.lang].contact;
+            copyToClipboard(EMAIL_ADDR, c.emailCopied, c.copyFallbackFail);
+          });
+        }
+
+        var copySummaryBtn = document.getElementById("copySummaryBtn");
+        if (copySummaryBtn) {
+          copySummaryBtn.addEventListener("click", function () {
+            var c = I18N_DATA[state.lang].contact;
+            copyToClipboard(c.summaryText, c.copied, c.copyFallbackFail);
+          });
+        }
+
+        var collabOpenBtn = document.getElementById("collabOpenBtn");
+        var mobileCollabBtn = document.getElementById("mobileCollabBtn");
+        var collabCloseBtn = document.getElementById("collabCloseBtn");
+        var collabCancelBtn = document.getElementById("collabCancelBtn");
+        var collabModal = document.getElementById("collabModal");
+        var collabForm = document.getElementById("collabForm");
+        var collabOpenMailDraftBtn = document.getElementById("collabOpenMailDraftBtn");
+        var collabCopyFormBtn = document.getElementById("collabCopyFormBtn");
+
+        if (collabOpenBtn) collabOpenBtn.addEventListener("click", openCollabModal);
+        if (mobileCollabBtn) mobileCollabBtn.addEventListener("click", openCollabModal);
+        if (collabCloseBtn) collabCloseBtn.addEventListener("click", closeCollabModal);
+        if (collabCancelBtn) collabCancelBtn.addEventListener("click", closeCollabModal);
+
+        if (collabModal) {
+          collabModal.addEventListener("click", function (e) {
+            if (e.target === collabModal) {
+              closeCollabModal();
+            }
+          });
+        }
+
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && collabModal && collabModal.classList.contains("open")) {
+            closeCollabModal();
+          }
+        });
+
+        if (collabCopyFormBtn) {
+          collabCopyFormBtn.addEventListener("click", function () {
+            var payload = validateAndBuildCollabPayload();
+            if (!payload) return;
+            var fullText = payload.subject + "\n\n" + payload.body;
+            copyToClipboard(fullText, payload.copySuccessMsg, payload.copyFailMsg, function (ok) {
+              if (ok) {
+                setModalStatus(payload.copySuccessMsg, false, null);
+              } else {
+                setModalStatus(payload.copyFailMsg, true, "general");
+              }
+            });
+          });
+        }
+
+        if (collabOpenMailDraftBtn) {
+          collabOpenMailDraftBtn.addEventListener("click", function () {
+            var payload = validateAndBuildCollabPayload();
+            if (!payload) return;
+            var mailHref =
+              MAILTO_URL +
+              "?subject=" +
+              encodeURIComponent(payload.subject) +
+              "&body=" +
+              encodeURIComponent(payload.body);
+            setModalStatus(payload.mailOpenedMsg, false, null);
+            window.location.href = mailHref;
+          });
+        }
+
+        if (collabForm) {
+          var nameInputEl = document.getElementById("collabName");
+          var emailInputEl = document.getElementById("collabEmail");
+          var msgInputEl = document.getElementById("collabMessage");
+
+          [nameInputEl, emailInputEl, msgInputEl].forEach(function (fieldEl) {
+            if (!fieldEl) return;
+            fieldEl.addEventListener("input", function () {
+              if (
+                state.modalErrorType === "required" &&
+                (nameInputEl.value || "").trim() &&
+                (emailInputEl.value || "").trim() &&
+                (msgInputEl.value || "").trim()
+              ) {
+                clearModalErrorIfType("required");
+              }
+            });
+          });
+
+          if (emailInputEl) {
+            function validateEmailFieldRealtime(showErrorWhenInvalid) {
+              var val = (emailInputEl.value || "").trim();
+              if (!val) {
+                if (!showErrorWhenInvalid) {
+                  clearModalErrorIfType("email");
+                }
+                return;
+              }
+              var cm = I18N_DATA[state.lang].collabModal;
+              if (!isValidEmailAddress(val)) {
+                if (showErrorWhenInvalid || state.modalErrorType === "email") {
+                  setModalStatus(cm.errEmail, true, "email");
+                }
+                return;
+              }
+              var typoSuggestion = detectEmailDomainTypo(val);
+              if (typoSuggestion) {
+                if (showErrorWhenInvalid || state.modalErrorType === "email") {
+                  setModalStatus(cm.errEmailTypo.replace("{suggestion}", typoSuggestion), true, "email");
+                }
+                return;
+              }
+              // 只要信箱格式與網域皆已更正為合法，不論先前狀態為何皆立即清除錯誤提示
+              var statusEl = document.getElementById("collabStatus");
+              if (
+                state.modalErrorType === "email" ||
+                (statusEl && statusEl.classList.contains("is-error") && state.modalErrorType !== "required")
+              ) {
+                setModalStatus("", false, null);
+              }
+            }
+
+            ["input", "change", "keyup"].forEach(function (evtName) {
+              emailInputEl.addEventListener(evtName, function () {
+                validateEmailFieldRealtime(false);
+              });
+            });
+
+            emailInputEl.addEventListener("blur", function () {
+              validateEmailFieldRealtime(true);
+            });
+          }
+
+          collabForm.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var payload = validateAndBuildCollabPayload();
+            if (!payload) return;
+            submitToGoogleSheet(payload);
+          });
+        }
+      }
+
+      initEvents();
+      applyLanguage("zh-Hant");
+    })();
+  </script>
+</body>
+</html>
